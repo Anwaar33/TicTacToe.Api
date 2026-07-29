@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="TicTacToe.Api/TicTacToe.Api.csproj" />
+  <Project Path="TicTacToe.Application/TicTacToe.Application.csproj" />
+  <Project Path="TicTacToe.Domain/TicTacToe.Domain.csproj" />
+  <Project Path="TicTacToe.Infrastructure/TicTacToe.Infrastructure.csproj" />
 </Solution>
