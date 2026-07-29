@@ -1,3 +1,7 @@
+using Microsoft.EntityFrameworkCore;
+using TicTacToe.Infrastructure.Data;
+
+
 namespace TicTacToe.Api
 {
     public class Program
@@ -5,6 +9,9 @@ namespace TicTacToe.Api
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+
+            builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
             var app = builder.Build();
 
             app.MapGet("/", () => "Hello World!");
