@@ -1,7 +1,8 @@
-﻿namespace TicTacToe.Application.DTOs.Auth;
-
-public class RegisterDto
+﻿namespace TicTacToe.Application.DTOs.Auth
 {
-    public string Username { get; set; } = "";   // Naya username
-    public string Password { get; set; } = "";   // Naya password
+    public class RegisterDto
+    {
+        public string Username { get; set; } = "";   // Naya username
+        public string Password { get; set; } = "";   // Naya password
+    }
 }
