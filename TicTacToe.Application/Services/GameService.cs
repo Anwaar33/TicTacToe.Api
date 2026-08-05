@@ -191,5 +191,13 @@ namespace TicTacToe.Application.Services
                 }).ToList()
             };
         }
+
+        public async Task<GameDto> GetGameAsync(string roomCode)
+        {
+            // Fetch the game with its players and messages, or fail if not found
+            var game = await _gameRepository.GetByRoomCodeAsync(roomCode) ?? throw new KeyNotFoundException("Game not found.");
+
+            return MapToDto(game);
+        }
     }
 }
